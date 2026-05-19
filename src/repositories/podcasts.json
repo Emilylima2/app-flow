@@ -1,0 +1,88 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId": "pQSuQmUfS30",
+    "categories": ["saúde", "esporte", "bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId": "4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "Felipão - Flow #339",
+    "videoId": "00000",
+    "categories": ["esporte", "programação"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "Xuxa",
+    "videoId": "00000",
+    "categories": ["humor"]
+  },
+
+  {
+    "podcastName": "flow",
+    "episode": "NEYMAR JR - Flow #412",
+    "videoId": "aB12Cd34Ef5",
+    "categories": ["esporte", "futebol", "entretenimento"]
+  },
+  {
+    "podcastName": "inteligencialtda",
+    "episode": "SERGIO SACANI - Ciência Sem Fim",
+    "videoId": "gH56Ij78Kl9",
+    "categories": ["ciência", "astronomia", "tecnologia"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "EMICIDA - Podpah #221",
+    "videoId": "mN90Op12Qr3",
+    "categories": ["música", "rap", "cultura"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "TATA WERNECK",
+    "videoId": "sT45Uv67Wx8",
+    "categories": ["humor", "tv", "entretenimento"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "ALAN TURING BRASIL - Flow #501",
+    "videoId": "yZ89Aa23Bb4",
+    "categories": ["tecnologia", "programação", "ia"]
+  },
+  {
+    "podcastName": "poddelas",
+    "episode": "VIH TUBE - PodDelas #188",
+    "videoId": "cC34Dd56Ee7",
+    "categories": ["influencer", "internet", "entretenimento"]
+  },
+  {
+    "podcastName": "inteligencialtda",
+    "episode": "RICARDO FELICIO - Inteligência Ltda",
+    "videoId": "fF78Gg90Hh1",
+    "categories": ["ciência", "clima", "debate"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "GUSTAVO GUANABARA - Flow #287",
+    "videoId": "iI12Jj34Kk5",
+    "categories": ["programação", "educação", "tecnologia"]
+  },
+  {
+    "podcastName": "podpah",
+    "episode": "WHINDERSSON NUNES - Podpah #310",
+    "videoId": "lL56Mm78Nn9",
+    "categories": ["humor", "comédia", "internet"]
+  },
+  {
+    "podcastName": "venus",
+    "episode": "MAISA SILVA",
+    "videoId": "oO90Pp12Qq3",
+    "categories": ["tv", "jovem", "entretenimento"]
+  }
+
+]
